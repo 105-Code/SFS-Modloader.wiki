@@ -16,10 +16,10 @@ These files is used to inject modloader code into unity game. the code for these
 
 ***
 
-# Instalation on MacOS
+# Installation on MacOS
 **Note:** The mod loader can run but there is an error reading the mod files so it is completely useless, but I am writing this guide in case anyone wants to fix this error on mac at least know how to run the mod loader. Also, this guide is similar to Linux, you can refer to the doorstop library to see how to install on Linux.  
 
-GGo to releases and download the modloader-macos version you need, then go to the Spaceflight Simulator folder like in the picture and do the following steps:  
+Go to releases and download the modloader-macos version you need, then go to the Spaceflight Simulator folder like in the picture and do the following steps:  
 ![Imgur](https://i.imgur.com/lAiY08O.png?1)  
 
 
@@ -36,5 +36,5 @@ Enter the following command in "Launch Options":
 
 **Note**:The path may vary, so you have to put the path where you have steam and the game installed
 
-3. Finally run the game to check that everything is working and you should see something like this 
+3. Finally run the game to check that everything is working, and you should see something like this 
 ![Imgur](https://i.imgur.com/Cps6Gji.png)
