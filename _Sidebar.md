@@ -1,5 +1,5 @@
 # English
-* [Installation](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
+* [Installation](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide)
 * [How to develop mods](https://github.com/105-Code/SFS-Modloader/wiki/How-to-develop-mods)
 
 # Spanish
