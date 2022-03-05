@@ -1,7 +1,7 @@
-# Where can i found mods?
-You can serch mods on SFS [forum](https://jmnet.one/sfs/forum/index.php?forums/authorised-game-mods.101/).
+# Where can I find mods?
+You can search for mods in SFS [forum](https://jmnet.one/sfs/forum/index.php?forums/authorised-game-mods.101/).
 
-# Instalation on Windows
+# Installation on Windows
 1. Go to "Spaceflight Simulator_Data/MODS" folder  
 ![Imgur](https://i.imgur.com/gQtjemY.png)
 
@@ -10,7 +10,7 @@ You can serch mods on SFS [forum](https://jmnet.one/sfs/forum/index.php?forums/a
 
 3. Execute the game  
  
-# Instalation on Mac
+# Installation on Mac
 **Note**: mods not working, this guide is just for documentation if anyone wants to fix
 
 1. Go to "Spaceflight Simulator" Folder  
