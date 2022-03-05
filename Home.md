@@ -4,7 +4,7 @@
      * [Installation on Mac(mods don't work, only developer documentation)](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide#instalation-on-macos)
 * [Mods Installation](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation)
      * [Windows mods](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation#installation-on-windows)
-     * [Mac mods(mods don't work, only developer documentation)](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation#instalation-on-macos)
+     * [Mac mods(mods don't work, only developer documentation)](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation#instalation-on-mac)
 * [How to develop mods](https://github.com/105-Code/SFS-Modloader/wiki/How-to-develop-mods)
 
 
