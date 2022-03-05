@@ -1,6 +1,6 @@
 # Requisitos
 * Visual studio Community
-* Tener .NET Framework >= 4.6
+* Tener .NET Framework >= 4.6.1
 * Descargar el dll de la versión de modloader que desee 
 
 # Creación de proyecto
@@ -57,4 +57,6 @@ namespace ModTest
 ```
 
 Por ultimo compile su proyecto para generar un archivo dll y colóquelo en la carpeta de MODS siguiendo los mismo pasos como si fuera a instalara un mod más.
+
+**Nota**: solo copie el archivo dll de su mod y no las dependencias 
 
