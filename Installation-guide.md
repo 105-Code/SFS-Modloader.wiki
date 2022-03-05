@@ -1,7 +1,7 @@
 # Installation on Windows
 Go to releases and download modloader-windows version you need. Once decompressed, follow the next steps.
 
-1. First, copy "doorstop_config.ini" and "winhttp.dll" into "Spaceflight Simulator Game" folder next to "Spaceflight Simulator.exe".
+1. First, copy "doorstop_config.ini" and "winhttp.dll" into "Spaceflight Simulator Game" folder next to "Spaceflight Simulator.exe".  
 ![Imgur](https://i.imgur.com/tXfPMNY.png)  
 These files is used to inject modloader code into unity game. the code for these files can be found at [this repo](https://github.com/NeighTools/UnityDoorstop)  
 
