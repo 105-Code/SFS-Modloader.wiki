@@ -1,3 +1,4 @@
+## [Home](https://github.com/105-Code/SFS-Modloader/wiki)
 # English
 * [Modloader Installation](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide)
      * [Installation on Windows](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide#installation-on-windows)
