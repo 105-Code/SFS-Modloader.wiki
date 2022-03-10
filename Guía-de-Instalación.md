@@ -17,7 +17,6 @@ Esos archivos son usados para inyectar el codigo del modloader dentro de ljuego.
 ***
 
 # Instalacion en MacOS
-**Nota:** El modloader puede ejecutarse en mac pero hay un error al momento de leer los archivos de los mods que lo vuelve inútil el modloader, pero escribo esta guía por si alguien quiere arreglar este error en mac, que por lo menos sepa como ejecutar el modloader. Además, esta guía es similar para linux, puedes revisar la guía de doorstop library para ver como se instala en linux.  
 
 Ve a versiones y descarga la versión modloader-macos que necesites, luego ve al folder donde tiene instalado Spaceflight Simulator como en la imagen y siga los siguientes pasos:  
 ![Imgur](https://i.imgur.com/t4zwXLy.png) 
@@ -30,6 +29,10 @@ Estos archivos son usados para inyectar el código del modloader dentro del jueg
 2. Ahora es necesario editar el comando de ejecución en Steam, Para hacer esto entre en Steam y a propiedades  
 ![Imgur](https://i.imgur.com/4qI6NzI.png)   
 
+3. It is necessary to add execute permission to "run.sh", to do this open the terminal in the folder and type the following command:
+```
+   chmod u+x run.sh
+```
 ![Imgur](https://i.imgur.com/axH20PN.png)  
 Ingres el sigueinte commando en "Opciones de lanzamiento":  
 `"users/myAccount/Application Support/Stream/steamapps/common/Spaceflight Simulator/run.sh" %command%`  
