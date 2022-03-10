@@ -2,7 +2,7 @@
 You can search for mods in SFS [forum](https://jmnet.one/sfs/forum/index.php?forums/authorised-game-mods.101/).
 
 # Installation on Windows
-**Note:**la carpeta debe tener el mismo nombre que mod entrypoint dll. For example: If I have a mod called Test.dll, my folder should be called Test
+**Note:** the folder should have the same name as mod entrypoint dll. For example: if I have a mod named Test.dll, my folder should be named Test
 
 1. Go to "Spaceflight Simulator_Data/MODS" folder  
 ![Imgur](https://i.imgur.com/gQtjemY.png)
@@ -14,7 +14,7 @@ You can search for mods in SFS [forum](https://jmnet.one/sfs/forum/index.php?for
  
 # Installation on Mac  
 
-**Note:**la carpeta debe tener el mismo nombre que mod entrypoint dll. For example: If I have a mod called Test.dll, my folder should be called Test
+**Note:** the folder should have the same name as mod entrypoint dll. For example: if I have a mod named Test.dll, my folder should be named Test
 
 1. Go to "Spaceflight Simulator" Folder  
 ![Imgur](https://i.imgur.com/Y1Zlf7V.png)
