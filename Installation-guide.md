@@ -22,7 +22,7 @@ Go to releases and download the modloader-macos version you need, then go to the
 ![Imgur](https://i.imgur.com/lAiY08O.png?1)  
 
 
-1. First, copy "run.sh", "doorstop_libs","0Harmony.dll" and "ModLoader.dll" to the "Spaceflight Simulator Game" folder next to "SpaceflightSimulator.app".
+1. First, copy "run.sh", "doorstop_libs","0Harmony.dll" and "ModLoader.dll" to the "Spaceflight Simulator Game" folder next to "SpaceflightSimulator.app".  
 ![Imgur](https://i.imgur.com/yLOeuBA.png)   
 These files are used to inject modloader code into the Unity game. The code for these files can be found in this [repository ](https://github.com/NeighTools/UnityDoorstop.Unix)  
 
