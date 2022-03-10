@@ -26,13 +26,14 @@ Ve a versiones y descarga la versión modloader-macos que necesites, luego ve al
 ![Imgur](https://i.imgur.com/Y1Zlf7V.png)  
 Estos archivos son usados para inyectar el código del modloader dentro del juego. El código de estos archivos los puedes encontrar en el siguiente [repositorio ](https://github.com/NeighTools/UnityDoorstop.Unix)  
 
-2. Ahora es necesario editar el comando de ejecución en Steam, Para hacer esto entre en Steam y a propiedades  
-![Imgur](https://i.imgur.com/4qI6NzI.png)   
 
-3. It is necessary to add execute permission to "run.sh", to do this open the terminal in the folder and type the following command:
+3. Es necesario agregar permisos de ejecución a "run.sh", para hacerlo abra una terminal en al carpeta y escriba el siguiente comando:
 ```
    chmod u+x run.sh
 ```
+
+2. Ahora es necesario editar el comando de ejecución en Steam, Para hacer esto entre en Steam y a propiedades  
+![Imgur](https://i.imgur.com/4qI6NzI.png)   
 ![Imgur](https://i.imgur.com/axH20PN.png)  
 Ingres el sigueinte commando en "Opciones de lanzamiento":  
 `"users/myAccount/Application Support/Stream/steamapps/common/Spaceflight Simulator/run.sh" %command%`  
