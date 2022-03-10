@@ -10,9 +10,7 @@ You can search for mods in SFS [forum](https://jmnet.one/sfs/forum/index.php?for
 
 3. Execute the game  
  
-# Installation on Mac
-**Note**: mods not working, this guide is just for documentation if anyone wants to fix
-
+# Installation on Mac  
 1. Go to "Spaceflight Simulator" Folder  
 ![Imgur](https://i.imgur.com/Y1Zlf7V.png)
 
