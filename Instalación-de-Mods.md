@@ -11,7 +11,6 @@ Puedes buscar mods en el [foro](https://jmnet.one/sfs/forum/index.php?forums/aut
 3. Ejecute el juego  
  
 # Instalación en Mac
-**Nota**: los mods no están funcionando, esta guía es solo para documentación si alguien desea arreglar el error 
 
 1. Vea la folder "Spaceflight Simulator"
 ![Imgur](https://i.imgur.com/Y1Zlf7V.png)
