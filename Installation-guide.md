@@ -17,17 +17,21 @@ These files is used to inject modloader code into unity game. the code for these
 ***
 
 # Installation on MacOS
-**Note:** The mod loader can run but there is an error reading the mod files so it is completely useless, but I am writing this guide in case anyone wants to fix this error on mac at least know how to run the mod loader. Also, this guide is similar to Linux, you can refer to the doorstop library to see how to install on Linux.  
 
 Go to releases and download the modloader-macos version you need, then go to the Spaceflight Simulator folder like in the picture and do the following steps:  
 ![Imgur](https://i.imgur.com/lAiY08O.png?1)  
 
 
-1. First, copy "run.sh", "doorstop_libs" and "ModLoaderMac.dll" to the "Spaceflight Simulator Game" folder next to "SpaceflightSimulator.app".
-![Imgur](https://i.imgur.com/Y1Zlf7V.png)  
+1. First, copy "run.sh", "doorstop_libs","0Harmony.dll" and "ModLoader.dll" to the "Spaceflight Simulator Game" folder next to "SpaceflightSimulator.app".
+![Imgur](https://i.imgur.com/yLOeuBA.png)   
 These files are used to inject modloader code into the Unity game. The code for these files can be found in this [repository ](https://github.com/NeighTools/UnityDoorstop.Unix)  
 
-2. Now it is necessary to edit the execution command in Steam, to do this enter Steam and go to properties
+3. It is necessary to add execute permission to "run.sh", to do this open the terminal in the folder and type the following command:
+```
+   chmod u+x run.sh
+```
+
+4. Now it is necessary to edit the execution command in Steam, to do this enter Steam and go to properties
 ![Imgur](https://i.imgur.com/FhSBn9N.png)  
 
 ![Imgur](https://i.imgur.com/VQhM8IX.png)  
@@ -36,5 +40,5 @@ Enter the following command in "Launch Options":
 
 **Note**:The path may vary, so you have to put the path where you have steam and the game installed
 
-3. Finally run the game to check that everything is working, and you should see something like this 
-![Imgur](https://i.imgur.com/Cps6Gji.png)
+5. Finally run the game to check that everything is working, and you should see something like this when you press `F1`
+![Imgur](https://i.imgur.com/0OnPcyz.gif)
