@@ -13,6 +13,7 @@ These files is used to inject modloader code into unity game. the code for these
   ![Imgur](https://i.imgur.com/gQtjemY.png)  
   "MODS" folder is used to store mod dll files.   
 
+4. Finally run the game to check that everything is working, and you should see game console when you press `F1`
 
 ***
 
