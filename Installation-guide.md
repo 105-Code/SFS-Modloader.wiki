@@ -30,16 +30,16 @@ These files are used to inject modloader code into the Unity game. The code for 
 3. It is necessary to add execute permission to "run.sh", to do this open the terminal in the folder and type the following command:
 ```
    chmod u+x run.sh
-```
-
-4. Now it is necessary to edit the execution command in Steam, to do this enter Steam and go to properties
+```  
+**Note:** if you don't know how to open the terminal look at this [link](https://www.maketecheasier.com/launch-terminal-current-folder-mac/)  
+4. Now it is necessary to edit the execution command in Steam, to do this enter Steam and go to properties  
 ![Imgur](https://i.imgur.com/FhSBn9N.png)  
 
 ![Imgur](https://i.imgur.com/VQhM8IX.png)  
 Enter the following command in "Launch Options":  
 `"users/myAccount/Application Support/Stream/steamapps/common/Spaceflight Simulator/run.sh" %command%`  
 
-**Note**:The path may vary, so you have to put the path where you have steam and the game installed
+**Note**:The path may vary, so you have to put the path where you have steam and the game installed. You can see where run.sh is if you type `pwd` in the terminal
 
 5. Finally run the game to check that everything is working, and you should see something like this when you press `F1`
 ![Imgur](https://i.imgur.com/0OnPcyz.gif)
