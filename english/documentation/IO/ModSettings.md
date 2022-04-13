@@ -22,14 +22,14 @@ There are not events for this class.
 
 ## Public Methods
 
-### void **addKeybinding**( `KeybindingsPC.Key` key, `KeybindingsPC.Key` defaultKey, `string` name, [SFSSettings](../Mod/SFSSettings.md) modSettings);
+### void **addKeybinding**( `KeybindingsPC.Key` key, `KeybindingsPC.Key` defaultKey, `string` name, [SFSSettings](SFSSettings) modSettings);
 This method adds simple hotkey buttons in the settings menu
 ```c#
   ModSettings.main.addKeybinding( MyLoadedSettings.My_Key, MyDefaultSettings.My_Key, "My_Key", MyLoadedSettings);
 ```  
 ---
 
-### void **addKeybinding**( `KeybindingsPC.Key[]` key, `KeybindingsPC.Key[]` defaultKey, `string` name, [SFSSettings](../Mod/SFSSettings.md) modSettings);
+### void **addKeybinding**( `KeybindingsPC.Key[]` key, `KeybindingsPC.Key[]` defaultKey, `string` name, [SFSSettings](SFSSettings) modSettings);
 This method adds multiple hotkey buttons in the settings menu
 ```c#
   ModSettings.main.addKeybinding( MyLoadedSettings.My_Key, MyDefaultSettings.My_Key, "My_Key", MyLoadedSettings);
