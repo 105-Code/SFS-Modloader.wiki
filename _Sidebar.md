@@ -1,18 +1,29 @@
-## [Home](https://github.com/105-Code/SFS-Modloader/wiki)
+## [Home](./Home.md)
 # English
-* [Modloader Installation](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide)
-     * [Installation on Windows](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide#installation-on-windows)
-     * [Installation on Mac](https://github.com/105-Code/SFS-Modloader/wiki/Installation-guide#installation-on-macos)
-* [Mods Installation](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation)
-     * [Windows mods](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation#installation-on-windows)
-     * [Mac mods](https://github.com/105-Code/SFS-Modloader/wiki/Mods-Installation#installation-on-mac)
-* [How to develop mods](https://github.com/105-Code/SFS-Modloader/wiki/How-to-develop-mods)
+* [Modloader Installation](english/guides/Installation-guide.md)
+  * [Installation on Windows](english/guides/Installation-guide.md#installation-on-windows)
+  * [Installation on Mac](english/guides/Installation-guide.md#installation-on-macos)
+* [Mods Installation](english/guides/Mods-Installation.md)
+  * [Windows mods](english/guides/Mods-Installation.md#installation-on-windows)
+  * [Mac mods](english/guides/Mods-Installation.md#installation-on-mac)
+* [How to develop mods](english/guides/How-to-develop-mods.md)
+* Code Documentation
+  * Helpers
+    * [KeybindingHelper](english/documentation/helpers/KeybindingHelper.md)
+    * [SceneHelper](english/documentation/helpers/SceneHelper.md)
+  * IO
+    * [ModSettings](english/documentation/IO/ModSettings.md)
+  * Mod
+    * [SFSSettings](english/documentation/Mod/SFSSettings.md)
+  * [Helper](english/documentation/Helper.md)
+  * [Loader](english/documentation/Loader.md)
+  * [SFSMod](english/documentation/SFSMod.md)
 
-# Spanish
-* [Instalación del ModLoader](https://github.com/105-Code/SFS-Modloader/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n)
-     * [Instalación en Windows](https://github.com/105-Code/SFS-Modloader/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#instalaci%C3%B3n-en-windows)
-     * [Instalación en Mac](https://github.com/105-Code/SFS-Modloader/wiki/Gu%C3%ADa-de-Instalaci%C3%B3n#instalacion-en-macos)
-* [Instalación de Mods](https://github.com/105-Code/SFS-Modloader/wiki/Instalación%20de%20Mods)
-     * [En Windows](https://github.com/105-Code/SFS-Modloader/wiki/Instalaci%C3%B3n%20de%20Mods#instalaci%C3%B3n-en-windows)
-     * [En Mac](https://github.com/105-Code/SFS-Modloader/wiki/Instalaci%C3%B3n%20de%20Mods#instalaci%C3%B3n-en-mac)
-* [Como desarrollar mods](https://github.com/105-Code/SFS-Modloader/wiki/Como-desarrollar-mods)
+# Español
+* [Instalación del ModLoader](spanish/guides/Gu%C3%ADa-de-Instalaci%C3%B3n.md)
+  * [Instalación en Windows](spanish/guides/Gu%C3%ADa-de-Instalaci%C3%B3n.md#instalaci%C3%B3n-en-windows)
+  * [Instalación en Mac ](spanish/guides/Gu%C3%ADa-de-Instalaci%C3%B3n.md#instalacion-en-macos)
+* [Instalación de Mods](spanish/guides/Instalaci%C3%B3n-de-Mods.md)
+  * [En Windows](spanish/guides/Instalaci%C3%B3n-de-Mods.md#installation-on-windows)
+  * [En Mac](spanish/guides/Instalaci%C3%B3n-de-Mods.md#installation-on-macos)
+* [Como desarrollar mods](spanish/guides/Como-desarrollar-mods.md)
