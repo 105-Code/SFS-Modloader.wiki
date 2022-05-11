@@ -53,17 +53,17 @@ public class MyMod: SFSMod
 
   public override void early_load()
   {
-    // to stuff here
+    // do stuff here
   }
 
   public override void load()
   {
-    // to stuff here
+    // do stuff here
   }
 
   public override void unload()
   {
-    // to stuff here
+    // do stuff here
   }
 }
 ```
